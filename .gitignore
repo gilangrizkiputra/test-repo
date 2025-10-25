@@ -1,0 +1,9 @@
+# Ignore sensitive config
+appsettings.Development.json
+appsettings.Staging.json
+appsettings.Production.json
+
+# Ignore local settings (optional)
+*.vs/
+bin/
+obj/
